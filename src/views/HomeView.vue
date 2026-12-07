@@ -13,7 +13,7 @@ import StatsBand from '@/components/home/StatsBand.vue'
 import QuoteBand from '@/components/home/QuoteBand.vue'
 import DisciplineMarquee from '@/components/shared/DisciplineMarquee.vue'
 import ProgramGrid from '@/components/programs/ProgramGrid.vue'
-import ClubMoments from '@/components/home/ClubMoments.vue'
+import ClubMarquee from '@/components/home/ClubMarquee.vue'
 import TrialBand from '@/components/shared/TrialBand.vue'
 import AsyncState from '@/components/ui/AsyncState.vue'
 import BaseButton from '@/components/ui/BaseButton.vue'
@@ -68,8 +68,8 @@ onBeforeUnmount(() => applyJsonLd('ld-organization', null))
           <h2 id="environment-title" class="mt-5 font-display text-display font-black uppercase">Wins &amp; <span class="text-outline-ember">moments</span></h2>
           <p class="mt-4 text-lg text-ash">Medals, trophies, international camps and our young champions: the people who make Black Wolf a club.</p>
         </div>
-        <ClubMoments :items="clubMoments" class="mt-10" />
       </div>
+      <ClubMarquee :items="clubMoments" class="mt-10" />
     </section>
 
     <TrialBand />
